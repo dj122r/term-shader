@@ -18,7 +18,8 @@
   },
   "scripts": {
     "build": "tsup src/index.ts src/cli.ts --format cjs,esm --clean && tsc --emitDeclarationOnly --declarationDir dist",
-    "dev": "tsx examples/demo.ts"
+    "dev": "tsx examples/demo.ts",
+    "prepare": "npm run build"
   },
   "keywords": [
     "cli",
